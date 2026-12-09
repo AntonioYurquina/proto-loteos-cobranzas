@@ -12,7 +12,7 @@
 export const preparadoPara: string[] = [];
 
 export const producto = {
-  nombre: 'Mojón',
+  nombre: 'Lindero',
   subtitulo: 'Loteos y cobranzas',
 };
 

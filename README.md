@@ -1,4 +1,4 @@
-# Mojón · Loteos y cobranzas
+# Lindero · Loteos y cobranzas
 
 > **Prototipo de demostración con datos 100 % ficticios.** Los nombres de compradores, DNI, CUIL, teléfonos, correos, montos y lotes son inventados. "Loteadora Demo S.R.L." y su CUIT no existen. Los recibos y reportes son ejemplos sin validez fiscal ni legal.
 

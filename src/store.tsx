@@ -4,7 +4,7 @@ import { generarDatos, VERSION_DATOS } from './data/seed';
 import { conv, derivar, type Derivados } from './lib/calc';
 import { diffDias, fechaEnMes, hoyISO, mesDe, sumarMeses } from './lib/fechas';
 
-const CLAVE = 'mojon.prototipo.datos';
+const CLAVE = 'lindero.prototipo.datos';
 
 function cargar(hoy: string): Datos {
   try {
